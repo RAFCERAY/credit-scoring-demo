@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "observations": 468,
+    "unique_identifiers": 315,
+    "class_counts": {
+      "Bon client": 237,
+      "Mauvais client": 231
+    }
+  },
+  "protocol": {
+    "training_observations": 373,
+    "test_observations": 95,
+    "auc_positive_label": "Mauvais client"
+  },
+  "models": {
+    "Régression logistique": {
+      "accuracy": 0.7894736842105263,
+      "auc_bad_class": 0.8550531914893618,
+      "f1_macro": 0.7894503546099291
+    },
+    "Random Forest": {
+      "accuracy": 0.7894736842105263,
+      "auc_bad_class": 0.8543882978723404,
+      "f1_macro": 0.7894503546099291
+    }
+  }
+}
